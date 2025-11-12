@@ -1,0 +1,1 @@
+This file explains how Scope N' Stack uses Git and GitHub for collaboration.
